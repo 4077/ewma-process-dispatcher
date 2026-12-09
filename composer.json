@@ -1,0 +1,12 @@
+{
+    "name": "fed/ewma-process-dispatcher",
+    "version": "0.1.0",
+    "type": "ewma-module",
+    "description": "ewma module ewma-process-dispatcher",
+    "minimum-stability": "stable",
+    "require": {
+        "php": ">=8.5",
+        "fed/ewma": "*",
+        "fed/std": "*"
+    }
+}
