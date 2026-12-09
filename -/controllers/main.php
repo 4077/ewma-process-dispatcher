@@ -52,9 +52,9 @@ class Main extends \Controller
 
         uasort($processes, function ($a, $b) use ($path, $direction) {
             if ($direction == 'asc') {
-                return ap($a, $path) > ap($b, $path);
+                return ap($a, $path) <=> ap($b, $path);
             } else {
-                return ap($a, $path) < ap($b, $path);
+                return ap($b, $path) <=> ap($a, $path);
             }
         });
 
