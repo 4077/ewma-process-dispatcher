@@ -1,6 +1,7 @@
 {
     "name": "fed/ewma-process-dispatcher",
     "version": "0.1.0",
+    "license": "MIT",
     "type": "ewma-module",
     "description": "ewma module ewma-process-dispatcher",
     "minimum-stability": "stable",
